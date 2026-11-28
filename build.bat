@@ -2,6 +2,7 @@
 setlocal
 cd /d "%~dp0"
 
+:: Change with your MSVC install location
 :: Prefer a modern vcvars64 environment (ignore ancient MSDEV cl on PATH).
 if exist "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat" (
     call "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat" >nul 2>&1
